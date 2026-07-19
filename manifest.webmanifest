@@ -1,0 +1,29 @@
+{
+  "id": "./self-discipline-dashboard.html",
+  "name": "向前｜个人自律驾驶舱",
+  "short_name": "向前",
+  "description": "管理家教、英语、备课、设计学习、竹笛和娱乐时间的个人行动系统。",
+  "lang": "zh-CN",
+  "start_url": "./self-discipline-dashboard.html",
+  "scope": "./",
+  "display": "standalone",
+  "display_override": ["window-controls-overlay", "standalone", "minimal-ui"],
+  "orientation": "any",
+  "background_color": "#f4f1e9",
+  "theme_color": "#1e3329",
+  "categories": ["productivity", "education", "lifestyle"],
+  "icons": [
+    {
+      "src": "./icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "./icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
